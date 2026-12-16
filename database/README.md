@@ -1,0 +1,1 @@
+Skema database di folder ini merupakan rancangan awal Supabase. Aktifkan RLS, tulis policy, dan siapkan proses server-side sebelum digunakan.
