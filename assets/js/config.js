@@ -1,0 +1,1 @@
+window.JAVASMK_CONFIG = { siteName: "JavaSMK Community", owner: "IqbalCraftMC", backendReady: false };
