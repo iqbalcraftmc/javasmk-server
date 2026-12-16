@@ -2,111 +2,26 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Halaman proyek JavaSMK Server dari IqbalCraftMC. Dokumentasi pengembangan server Minecraft Java dan Bedrock.">
-  <title>JavaSMK Server | IqbalCraftMC</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0b1220;
-      --panel: #121d30;
-      --text: #edf3ff;
-      --muted: #a8b5ca;
-      --accent: #55d68b;
-      --line: #26364e;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: radial-gradient(ellipse at top, #19334a 0, var(--bg) 55%);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    .container { width: min(920px, calc(100% - 32px)); margin: auto; }
-    header { padding: 24px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-    .brand { font-weight: 800; letter-spacing: .3px; }
-    .brand span { color: var(--accent); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .hero { padding: 76px 0 58px; text-align: center; }
-    .eyebrow { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; }
-    h1 { font-size: clamp(2.4rem, 8vw, 4.8rem); line-height: 1.05; margin: 14px 0; }
-    .lead { color: var(--muted); max-width: 650px; margin: 0 auto; font-size: 1.1rem; }
-    .status { display: inline-flex; align-items: center; gap: 9px; margin-top: 28px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: #14253a; color: #dce8f8; font-size: .9rem; }
-    .dot { width: 9px; height: 9px; border-radius: 50%; background: #f0bd4f; }
-    section { padding: 26px 0; }
-    h2 { font-size: 1.5rem; margin: 0 0 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
-    .card { background: rgba(18, 29, 48, .9); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
-    .card h3 { margin: 0 0 7px; font-size: 1.05rem; }
-    .card p { color: var(--muted); margin: 0; font-size: .95rem; }
-    .note { color: var(--muted); }
-    footer { border-top: 1px solid var(--line); margin-top: 46px; padding: 24px 0 36px; color: var(--muted); font-size: .9rem; text-align: center; }
-    @media (max-width: 560px) { header { align-items: flex-start; flex-direction: column; } .hero { padding-top: 52px; } }
-  </style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="JavaSMK Community — komunitas Minecraft untuk Java dan Bedrock.">
+  <title>JavaSMK Community</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">IqbalCraft<span>MC</span></div>
-      <a href="https://github.com/iqbalcraftmc/javasmk-server" target="_blank" rel="noopener noreferrer">GitHub proyek ↗</a>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="eyebrow">Proyek Minecraft</div>
-        <h1>JavaSMK Server</h1>
-        <p class="lead">Proyek pengembangan server Minecraft dari IqbalCraftMC, dengan rencana dukungan Java Edition dan Bedrock Edition.</p>
-        <div class="status"><span class="dot" aria-hidden="true"></span> Dalam tahap perencanaan</div>
-      </section>
-
-      <section>
-        <h2>Tentang proyek</h2>
-        <div class="card">
-          <p class="note">JavaSMK Server sedang dipersiapkan sebagai server multiplayer Minecraft. Halaman ini menjadi pusat informasi awal dan dokumentasi perkembangan proyek.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>Rencana fitur</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Java &amp; Bedrock</h3>
-            <p>Rencana dukungan pemain dari kedua edisi Minecraft.</p>
-          </article>
-          <article class="card">
-            <h3>Survival SMP</h3>
-            <p>Mode survival multiplayer sebagai pengalaman utama.</p>
-          </article>
-          <article class="card">
-            <h3>Plugin &amp; fitur</h3>
-            <p>Pengembangan sistem plugin, rank, dan fitur komunitas.</p>
-          </article>
-          <article class="card">
-            <h3>Website &amp; subdomain</h3>
-            <p>Persiapan website resmi serta alamat subdomain server.</p>
-          </article>
-        </div>
-      </section>
-
-      <section>
-        <h2>Informasi server</h2>
-        <div class="card">
-          <p class="note">Alamat server, versi Minecraft, jadwal operasional, dan informasi bergabung akan ditambahkan setelah infrastrukturnya siap.</p>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div>© <span id="year"></span> IqbalCraftMC · JavaSMK Server</div>
-      <div>Halaman proyek — bukan halaman status server online.</div>
-    </footer>
-  </div>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+  <header class="site-header"><a class="brand" href="index.html">JavaSMK<span>Community</span></a><nav><a href="forum/index.html">Forum</a><a href="servers/index.html">Server</a><a href="events/index.html">Events</a><a href="about/index.html">Tentang</a></nav><div class="header-actions"><a class="button button-ghost" href="login.html">Masuk</a><a class="button" href="register.html">Gabung</a></div></header>
+  <main>
+    <section class="hero container"><p class="eyebrow">MINECRAFT • COMMUNITY • FRIENDS</p><h1>Satu komunitas.<br><span>Banyak petualangan.</span></h1><p class="lead">Tempat berkumpulnya pemain Minecraft Java dan Bedrock untuk berbagi cerita, berdiskusi, mencari teman bermain, dan mengikuti kegiatan komunitas.</p><div class="hero-actions"><a class="button" href="register.html">Gabung komunitas</a><a class="button button-ghost" href="forum/index.html">Jelajahi forum</a></div><div class="status-pill"><span class="status-dot"></span> Website dalam tahap pengembangan</div></section>
+    <section class="container section"><div class="section-heading"><p class="eyebrow">JELAJAHI</p><h2>Semua aktivitas komunitas</h2></div><div class="grid">
+      <a class="panel feature" href="forum/index.html"><span class="feature-icon">▤</span><h3>Forum diskusi</h3><p>Bagikan ide, pertanyaan, panduan, dan cerita Minecraft.</p></a>
+      <a class="panel feature" href="chat/index.html"><span class="feature-icon">◌</span><h3>Chat komunitas</h3><p>Ngobrol bersama anggota komunitas secara langsung.</p></a>
+      <a class="panel feature" href="media/index.html"><span class="feature-icon">▧</span><h3>Media</h3><p>Tempat berbagi screenshot, video, dan karya kreatif.</p></a>
+      <a class="panel feature" href="members/index.html"><span class="feature-icon">♙</span><h3>Anggota</h3><p>Kenali pemain dan creator lain di komunitas.</p></a>
+      <a class="panel feature" href="events/index.html"><span class="feature-icon">✦</span><h3>Events</h3><p>Lihat kegiatan, mabar, dan agenda komunitas.</p></a>
+      <a class="panel feature" href="servers/index.html"><span class="feature-icon">▦</span><h3>Server Minecraft</h3><p>Informasi server Java, Bedrock, dan crossplay.</p></a>
+    </div></section>
+    <section class="container section"><div class="panel callout"><div><p class="eyebrow">JAVA & BEDROCK</p><h2>Temukan teman mabar-mu.</h2><p class="muted">Informasi alamat dan status server akan ditampilkan setelah server siap digunakan.</p></div><a class="button" href="servers/index.html">Lihat server</a></div></section>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> IqbalCraftMC · JavaSMK Community</span><a href="contact/index.html">Kontak</a></footer>
+  <script src="assets/js/config.js"></script><script src="assets/js/main.js"></script>
+</body></html>
